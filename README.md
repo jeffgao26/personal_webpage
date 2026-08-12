@@ -42,17 +42,17 @@ Because the pages load data via `<script>` tags (not `fetch`), you can just doub
 
 ## Deploy to GitHub Pages
 
-1. Create a new GitHub repo. If you want it at `yourname.github.io`, name the repo exactly that; otherwise any name works and it'll be served at `yourname.github.io/repo-name`.
+1. Create a new GitHub repo named `yourusername.github.io` — this will host your site at `https://yourusername.github.io`.
 2. Push these files to the repo's `main` branch:
    ```
    git init
    git add .
    git commit -m "Initial site"
    git branch -M main
-   git remote add origin https://github.com/yourname/your-repo.git
+   git remote add origin https://github.com/yourusername/yourusername.github.io.git
    git push -u origin main
    ```
 3. In the repo on GitHub: **Settings → Pages → Source → Deploy from a branch**, pick `main` and `/ (root)`, save.
-4. Your site will be live at the URL GitHub shows there within a minute or two.
+4. Your site will be live at `https://yourusername.github.io` within a minute or two.
 
 To publish a new log entry later, just edit the relevant `data/*.js` file, commit, and push — the live site updates automatically.
