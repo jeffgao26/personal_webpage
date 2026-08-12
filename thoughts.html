@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thoughts - Your Name</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Your Name</a>
+      <ul class="nav-links">
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="thoughts.html">Thoughts</a></li>
+        <li><a href="learning.html">Learning</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1>Thoughts</h1>
+    <div id="thoughts-container" class="log-container"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Your Name</p>
+  </footer>
+
+  <script src="data/data-thoughts.js"></script>
+  <script src="js/render.js"></script>
+  <script>
+    renderLog(thoughtsData, 'thoughts-container', 'thought');
+  </script>
+</body>
+</html>
